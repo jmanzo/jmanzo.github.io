@@ -29,6 +29,10 @@ export const SITE = {
 export const CONTACT = {
   bookingUrl: "https://calendly.com/jdevmanzo-1/30min",
   bookingLabel: "Book a 30-min call",
+  /** Jean's public calendar, used by the Spanish pages (/es/auditoria/). */
+  meetingUrl: "https://cal.com/jean-manzo-b76bak/30min",
+  /** Instagram DM thread with @soyjeanmanzo, where the AUDITORÍA keyword lands. */
+  instagramDm: "https://ig.me/m/soyjeanmanzo",
   /** Where data requests under the Spanish privacy policy go. */
   email: "jdevmanzo@gmail.com",
   /**

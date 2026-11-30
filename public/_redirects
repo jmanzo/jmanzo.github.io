@@ -4,3 +4,7 @@
 /free-tier/   /    301
 /audit        /    301
 /audit/       /    301
+
+# Instagram bio link (@soyjeanmanzo). 302 so the destination can change.
+/auditoria    /es/auditoria/    302
+/auditoria/   /es/auditoria/    302
