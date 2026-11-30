@@ -1,0 +1,188 @@
+---
+import Base from "../../layouts/Base.astro";
+import Years from "../../components/Years.astro";
+import { CAREER, CONTACT } from "../../consts";
+
+// Landing for the AUDITORÍA keyword on Instagram: the bio link points to
+// jeanmanzo.com/auditoria (public/_redirects sends it here). It delivers the
+// 5-layer checklist that the DM automation also sends, and offers the next
+// step: send the store link, or book a call on Jean's public calendar.
+
+const checklist = "/es/checklist-auditoria-shopify-5-capas.pdf";
+
+const layers = [
+  { name: "Datos", question: "¿Los números que ves son reales?" },
+  { name: "Catálogo", question: "¿Google y tus clientes encuentran bien tus productos?" },
+  { name: "Tema y apps", question: "¿Qué código corre en tu tienda sin que lo sepas?" },
+  { name: "Operación", question: "¿Qué haces a mano todos los días?" },
+  { name: "Seguridad", question: "¿Tu tienda y tus clientes están protegidos?" },
+];
+
+const steps = [
+  {
+    title: "Revisas tu tienda",
+    body: "Descarga el checklist y marca las verificaciones que ya cumples. No necesitas saber programar.",
+  },
+  {
+    title: "Me mandas el link de tu tienda",
+    body: "Por Instagram o WhatsApp. Te digo qué capa revisaría primero y por qué.",
+  },
+  {
+    title: "Lo vemos en una llamada",
+    body: "Si quieres que lo arregle yo, hablamos 30 minutos y te digo qué haría, cuánto toma y cuánto cuesta.",
+  },
+];
+
+const proofs = [
+  {
+    who: "Cliente de Shopify · noviembre 2026",
+    what: "Jean quitó lo que sobraba en mi tienda, mejoró la eficiencia operativa y actualizó una herramienta para que el producto fuera más simple para mis clientes. Cuida mucho los detalles y hasta propone soluciones alternativas.",
+    note: "Reseña 5.0, traducida del inglés.",
+  },
+  {
+    who: "Marlies Dekkers",
+    what: "Bajé el tiempo de carga del contenido principal de 14 s a 6 s.",
+    href: "https://marliesdekkers.com",
+  },
+  {
+    who: "Duilify",
+    what: "Mi propia app de pruebas de precio, publicada en la App Store de Shopify.",
+    href: "https://apps.shopify.com/duilify",
+  },
+];
+
+const whatsappText = "Hola Jean, vengo de Instagram. Quiero que revises mi tienda: ";
+const whatsappUrl = `https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(whatsappText)}`;
+---
+
+<Base
+  title="Audita tu tienda Shopify en 5 capas"
+  description="Checklist gratis de 15 verificaciones para encontrar lo que le cuesta ventas, tiempo o seguridad a tu tienda Shopify. Sin saber programar."
+>
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">
+          <span class="dot"></span>
+          <span class="lab">Checklist gratis · 15 verificaciones</span>
+        </div>
+        <h1>Audita tu tienda Shopify <em>en 5 capas</em></h1>
+        <p class="lede">
+          Encuentra lo que te cuesta ventas, tiempo o seguridad. Lo revisas tú, sin saber programar.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-a" href={checklist} download>Descargar el checklist (PDF)</a>
+          <a class="btn btn-b" href={CONTACT.meetingUrl} target="_blank" rel="noopener noreferrer">
+            Agendar 30 min conmigo
+          </a>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Las 5 capas</h2>
+          <span class="lab">3 verificaciones cada una</span>
+        </div>
+        <ol class="layers">
+          {
+            layers.map((l, i) => (
+              <li>
+                <span class="layer-n">{String(i + 1).padStart(2, "0")}</span>
+                <div>
+                  <p class="layer-name">{l.name}</p>
+                  <p class="layer-q">{l.question}</p>
+                </div>
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap sec split">
+      <h2>Cómo funciona</h2>
+      <div class="col">
+        <ol class="steps">
+          {
+            steps.map((s, i) => (
+              <li class="step">
+                <div class="step-n">{String(i + 1).padStart(2, "0")}</div>
+                <div>
+                  <h3>{s.title}</h3>
+                  <p>{s.body}</p>
+                </div>
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap sec split">
+      <h2>Quién está detrás</h2>
+      <div class="col">
+        <p class="claim">
+          Soy Jean Manzo. Llevo <Years since={CAREER.developerSince} /> años en desarrollo web,{" "}
+          <Years since={CAREER.shopifySince} /> de ellos dentro de Shopify. Hoy automatizo tiendas con IA.
+        </p>
+        <ul class="quotes">
+          {
+            proofs.map((p) => (
+              <li>
+                <blockquote>{p.what}</blockquote>
+                <p class="lab who">
+                  {p.href ? (
+                    <a href={p.href} target="_blank" rel="noopener noreferrer">
+                      {p.who}
+                    </a>
+                  ) : (
+                    p.who
+                  )}
+                </p>
+                {p.note && <p class="note">{p.note}</p>}
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="closer" id="contact">
+    <div class="wrap">
+      <h2>¿Te quedaron casillas sin marcar?</h2>
+      <p>
+        Mándame el link de tu tienda y te digo qué capa revisaría primero. Si prefieres hablarlo,
+        agenda 30 minutos conmigo.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-a" href={CONTACT.meetingUrl} target="_blank" rel="noopener noreferrer">
+          Agendar 30 min
+        </a>
+        <a class="btn btn-b" href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+          Escribirme por WhatsApp
+        </a>
+        <a class="btn btn-b" href={CONTACT.instagramDm} target="_blank" rel="noopener noreferrer">
+          Escribirme por Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .layers { list-style: none; margin: 0; padding: 0; }
+  .layers li {
+    display: grid; grid-template-columns: 36px 1fr; gap: 12px; align-items: start;
+    padding: 14px 20px; border-bottom: 1px solid var(--rule);
+  }
+  .layers li:last-child { border-bottom: 0; }
+  .layer-n { font-family: var(--f-mono); font-size: 13px; font-weight: 600; color: var(--signal); padding-top: 3px; }
+  .layer-name { font-family: var(--f-display); font-weight: 700; font-size: 17px; line-height: 1.3; }
+  .layer-q { color: var(--ink-2); font-size: 15px; }
+  .note { font-size: 13.5px; color: var(--ink-3); margin-top: 4px; }
+</style>
