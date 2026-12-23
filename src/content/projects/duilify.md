@@ -1,5 +1,5 @@
 ---
-title: "Duilify: A/B price testing app on the Shopify App Store"
+title: "Duilify: A/B price testing app for Shopify"
 description: "A Shopify app for testing different prices on the same products. The storefront splits visitors into price groups, a Cart Transform Function charges the right price at checkout, and order webhooks feed the results."
 tier: more
 order: 40
@@ -8,10 +8,8 @@ client: "My own product"
 engagement: "Designed, built and published solo"
 role: "Founder and sole developer"
 period: "2024–2025"
-status: "Published on the Shopify App Store"
+status: "Archived. It was published on the Shopify App Store"
 stack: ["Remix", "TypeScript", "Shopify Functions", "Theme app extension", "Prisma", "PostgreSQL", "Polaris", "Vitest"]
-links:
-  - { label: "App Store listing", href: "https://apps.shopify.com/duilify" }
 cover: "../../assets/projects/duilify-promo.jpg"
 coverAlt: "Duilify App Store artwork showing the test setup screen with control and test groups"
 ---
@@ -28,6 +26,6 @@ Merchants guess at prices. Duilify lets them test instead: create a test, put pr
 - **Checkout.** A Cart Transform Function reads the visitor's group from the cart line and the price rules from a variant metafield, and sets the line price inside Shopify's checkout. The price a visitor saw is the price they pay.
 - **Results.** Order webhooks, processed idempotently, record sales per group for the analytics view.
 
-The app passed Shopify's App Store review and is listed publicly.
+The app passed Shopify's App Store review and was listed publicly. It's no longer maintained or available to install.
 
 ![Duilify storefront preview with a production test running on a demo store](../../assets/projects/duilify-ui.jpg)
