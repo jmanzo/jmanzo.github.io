@@ -27,7 +27,7 @@ We decided to create a sticky CTA button that would follow users as they scrolle
 
 Regarding the technical implementation (**my main work on this CRO Experiment**), I wanted to provide a bit more information because, you know, I love to share my contributions with _the Dev/Shopify community_ and the best possible development standards.
 
-One of the first things we like to do in [DTC Pages](https://www.dtcpages.com/) is separate all our code implementations into specific global Shopify Liquid, JS, and CSS files that we can reference as snippets. This way, if an experiment wins, it’s easier for us to deploy or remove our code, as well as a better control versioning (this was a helpful idea a partner of mine in [DTC Pages](https://www.dtcpages.com/) shared a time ago. Cheers, [Hemnys Chacón](https://www.linkedin.com/in/hemnys-chacon/)).
+One of the first things we liked to do at [DTC Pages](https://www.dtcpages.com/) was separate all our code implementations into specific global Shopify Liquid, JS, and CSS files that we can reference as snippets. This way, if an experiment wins, it’s easier for us to deploy or remove our code, as well as a better control versioning (this was a helpful idea a partner of mine in [DTC Pages](https://www.dtcpages.com/) shared a time ago. Cheers, [Hemnys Chacón](https://www.linkedin.com/in/hemnys-chacon/)).
 
 The implementation was as follows:
 
