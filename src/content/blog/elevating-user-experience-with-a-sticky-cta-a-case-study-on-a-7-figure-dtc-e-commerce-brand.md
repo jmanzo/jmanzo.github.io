@@ -2,10 +2,12 @@
 title: "Elevating User Experience with a Sticky CTA: A Case Study on a 7-Figure DTC e-commerce brand"
 description: "A case study on building a sticky CTA button for a 7-figure DTC Shopify product page: the approach, the technical implementation, and the conversion results."
 pubDate: 2024-07-02
-updatedDate: 2025-07-08
+updatedDate: 2026-12-28
 tags: ["cro", "case-study", "shopify"]
 ---
-In the ever-evolving world of e-commerce and CRO, optimizing the user experience is crucial for driving conversions and boosting revenue. At [DTC Pages](https://www.dtcpages.com/) (the company I work for), we’re all about pushing the boundaries of web development and creating innovative solutions for our clients. Recently, we had the pleasure of working with a brand to implement a sticky Call to Action (CTA) button on their product template. The results? Well, let’s say they were nothing short of amazing!
+**The short version:** shoppers had to scroll back up to add to cart, so I built a button that follows them down the page. In an A/B test it raised conversion, with an estimated 121 extra purchases a month. Revenue per visitor didn't reach statistical significance.
+
+In the ever-evolving world of e-commerce and CRO, optimizing the user experience is crucial for driving conversions and boosting revenue. While I was working at [DTC Pages](https://www.dtcpages.com/), we were all about pushing the boundaries of web development and creating innovative solutions for our clients. We had the pleasure of working with a brand to implement a sticky Call to Action (CTA) button on their product template. The results? Well, let’s say they were nothing short of amazing!
 
 ### The Challenge
 
@@ -179,6 +181,6 @@ Our experiment was dubbed “Product | Sticky CTA,” and the results were nothi
 
 ### Conclusion
 
-Our experiment with this popular Shark Tank-funded e-commerce brand demonstrates the power of a well-placed sticky Call To Action in enhancing user experience and driving conversions.
+Our experiment with this DTC brand demonstrates the power of a well-placed sticky Call To Action in enhancing user experience and driving conversions.
 
 This case study not only highlights our technical prowess but also our fun, irreverent approach to web development. We believe in making meaningful changes that drive results, all while keeping things light and engaging. So, what’s your next big idea? Let’s make it a reality!

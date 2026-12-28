@@ -18,7 +18,8 @@ export const SITE = {
   description: `Senior developer. ${devYears} years building for the web, ${shopifyYears} of them inside Shopify: custom apps, theme app extensions, Liquid themes and Plus builds.`,
   author: "Jean Manzo",
   role: "Senior Developer",
-  location: "Medellín, Colombia",
+  /** Only for the Spanish privacy policy, which has to name the data controller's domicile. */
+  legalDomicile: "Medellín, Colombia",
   url: "https://jeanmanzo.com",
 } as const;
 

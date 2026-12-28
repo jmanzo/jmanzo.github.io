@@ -13,7 +13,7 @@ const year = new Date().getFullYear();
 
 <footer>
   <div class="wrap">
-    <span>© {year} {SITE.author} · {ui.role} · {SITE.location}</span>
+    <span>© {year} {SITE.author} · {ui.role}</span>
     <nav aria-label={Astro.props.lang === "es" ? "Enlaces" : "Elsewhere"}>
       {ui.footerLinks.map((l) => <a href={l.href}>{l.label}</a>)}
       {
